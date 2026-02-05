@@ -1,0 +1,261 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>React Components</title>
+  <style>
+
+    body {
+        font-family: sans-serif;
+    }
+
+    ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    li {
+        margin: 0 0 15px 0;
+        padding: 0;
+    }
+
+    li span {
+        display: block;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <script type="text/babel" data-type="module">
+    import React from "https://esm.sh/react@19";
+    import ReactDOM from "https://esm.sh/react-dom@19/client";
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+
+    const studentsData = [
+        {
+            id: '1',
+            firstName: 'Mark',
+            lastName: 'James',
+            studentNumber: '000123456',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6407',
+                courseName: 'Web Dev IV',
+                courseSection: 310,
+                currentGrade: 'B+',
+                finalGrade: null
+            },
+            {
+                id: '2',
+                courseCode: 'MTM6404',
+                courseName: 'Web Dev with Front-End Framework',
+                courseSection: 310,
+                currentGrade: 'A+',
+                finalGrade: null
+            }
+            ]
+        },
+        {
+            id: '2',
+            firstName: 'Sarah',
+            lastName: 'Chen',
+            studentNumber: '000123457',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6407',
+                courseName: 'Web Dev IV',
+                courseSection: 310,
+                currentGrade: 'A',
+                finalGrade: null
+            }
+            ]
+        },
+        {
+            id: '3',
+            firstName: 'Alex',
+            lastName: 'Rodriguez',
+            studentNumber: '000123458',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6404',
+                courseName: 'Web Dev with Front-End Framework',
+                courseSection: 310,
+                currentGrade: 'B',
+                finalGrade: null
+            }
+            ]
+        },
+        {
+            id: '4',
+            firstName: 'Emily',
+            lastName: 'Thompson',
+            studentNumber: '000123459',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6407',
+                courseName: 'Web Dev IV',
+                courseSection: 310,
+                currentGrade: 'A-',
+                finalGrade: null
+            },
+            {
+                id: '2',
+                courseCode: 'MTM6404',
+                courseName: 'Web Dev with Front-End Framework',
+                courseSection: 310,
+                currentGrade: 'B+',
+                finalGrade: null
+            }
+            ]
+        },
+        {
+            id: '5',
+            firstName: 'David',
+            lastName: 'Kim',
+            studentNumber: '000123460',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6404',
+                courseName: 'Web Dev with Front-End Framework',
+                courseSection: 310,
+                currentGrade: 'A',
+                finalGrade: null
+            }
+            ]
+        },
+        {
+            id: '6',
+            firstName: 'Jessica',
+            lastName: 'Martinez',
+            studentNumber: '000123461',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6407',
+                courseName: 'Web Dev IV',
+                courseSection: 310,
+                currentGrade: 'B-',
+                finalGrade: null
+            }
+            ]
+        },
+        {
+            id: '7',
+            firstName: 'Michael',
+            lastName: 'Wong',
+            studentNumber: '000123462',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6407',
+                courseName: 'Web Dev IV',
+                courseSection: 310,
+                currentGrade: 'C+',
+                finalGrade: null
+            },
+            {
+                id: '2',
+                courseCode: 'MTM6404',
+                courseName: 'Web Dev with Front-End Framework',
+                courseSection: 310,
+                currentGrade: 'B',
+                finalGrade: null
+            }
+            ]
+        },
+        {
+            id: '8',
+            firstName: 'Lauren',
+            lastName: 'Anderson',
+            studentNumber: '000123463',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6404',
+                courseName: 'Web Dev with Front-End Framework',
+                courseSection: 310,
+                currentGrade: 'A+',
+                finalGrade: null
+            }
+            ]
+        },
+        {
+            id: '9',
+            firstName: 'Chris',
+            lastName: 'Patel',
+            studentNumber: '000123464',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6407',
+                courseName: 'Web Dev IV',
+                courseSection: 310,
+                currentGrade: 'A-',
+                finalGrade: null
+            }
+            ]
+        },
+        {
+            id: '10',
+            firstName: 'Rachel',
+            lastName: 'Turner',
+            studentNumber: '000123465',
+            courses: [
+            {
+                id: '1',
+                courseCode: 'MTM6407',
+                courseName: 'Web Dev IV',
+                courseSection: 310,
+                currentGrade: 'B+',
+                finalGrade: null
+            },
+            {
+                id: '2',
+                courseCode: 'MTM6404',
+                courseName: 'Web Dev with Front-End Framework',
+                courseSection: 310,
+                currentGrade: 'A-',
+                finalGrade: null
+            }
+            ]
+        }
+    ];
+
+    const siteName = 'Intro to React';
+
+    const StudentListItem = (props) => {
+
+        const { student } = props;
+
+        return (
+            <li></li>
+        );
+    }
+
+    const StudentsList = (props) => {
+        return (
+            <ul>
+            </ul>
+        );
+    }
+
+    function App() {
+      return (
+        <div className="app">
+        </div>
+      );
+    }
+
+    root.render(<App />);
+  </script>
+</body>
+</html>
